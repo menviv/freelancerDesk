@@ -1,0 +1,17 @@
+node_modules
+.next
+.vercel
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+coverage
+playwright-report
+test-results
+.vitest-cache
+.tsbuildinfo
+*.tsbuildinfo
+.supabase/
+supabase/.branches
+supabase/.temp

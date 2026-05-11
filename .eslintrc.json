@@ -1,0 +1,21 @@
+{
+  "extends": ["next/core-web-vitals", "next/typescript", "plugin:security/recommended-legacy"],
+  "plugins": ["security"],
+  "rules": {
+    "security/detect-object-injection": "off",
+    "security/detect-non-literal-fs-filename": "off",
+    "@typescript-eslint/no-unused-vars": [
+      "warn",
+      { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }
+    ],
+    "@typescript-eslint/consistent-type-imports": ["warn", { "prefer": "type-imports" }]
+  },
+  "overrides": [
+    {
+      "files": ["**/*.test.ts", "**/*.test.tsx", "tests/**/*"],
+      "rules": {
+        "security/detect-non-literal-regexp": "off"
+      }
+    }
+  ]
+}
